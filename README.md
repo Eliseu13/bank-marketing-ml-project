@@ -1,42 +1,75 @@
-
 # Bank Marketing Prediction System
 
-## Overview
-A Machine Learning project designed to predict whether a bank
-customer will subscribe to a term deposit.
+## 1. Project Overview
 
-## Dataset
-UCI Bank Marketing Dataset:
-45,211 records and 17 original features.
+An end-to-end Machine Learning project designed to predict whether a bank customer will subscribe to a term deposit following a marketing campaign.
 
-## Machine Learning Models
+The project covers data preprocessing, model development, evaluation, and threshold optimization.
+
+## 2. Dataset
+
+- Source: UCI Bank Marketing Dataset
+- Records: 45,211
+- Original features: 17
+- Target variable: Customer subscription (Yes/No)
+
+## 3. Machine Learning Models
+
+Two classification algorithms were developed:
+
 - Logistic Regression
 - Random Forest Classifier
 
-## Evaluation
-Models evaluated using:
-- Accuracy
-- Precision
-- Recall
-- F1 Score
-- ROC AUC
-- PR AUC
+## 4. Model Evaluation
 
-The final experiments exclude the duration feature to avoid
-using information unavailable before a marketing call.
+Both models were evaluated using an independent test set of 9,043 records.
 
-## Technologies
+| Metric | Logistic Regression | Random Forest |
+|---|---:|---:|
+| Accuracy | 88% | 88% |
+| ROC-AUC | 0.7720 | 0.8005 |
+| Precision (Yes) | 0.48 | 0.47 |
+| Recall (Yes) | 0.42 | 0.49 |
+| F1-Score (Yes) | 0.45 | 0.48 |
+
+## 5. Feature Importance
+
+Permutation importance identified the following influential features:
+
+1. Month
+2. Contact
+3. Housing
+4. Previous campaign outcome
+5. Day
+
+## 6. Key Findings
+
+- Random Forest achieved the highest ROC-AUC.
+- Random Forest obtained better recall and F1-score for the positive class.
+- Month and contact were the most influential features.
+- Machine Learning can support data-driven bank marketing decisions.
+
+## 7. Technologies Used
+
 - Python
 - Pandas
 - NumPy
 - Scikit-learn
 - Matplotlib
 - Seaborn
-- Joblib
+- Google Colab
 
-## Model
-The trained Random Forest model is saved in:
-models/bank_marketing_model.pkl
+## 8. Project Structure
 
-## Author
-Machine Learning Portfolio Project
+```text
+bank-marketing-ml-project/
+├── 01_bank_marketing_ml_system.ipynb
+├── README.md
+└── requirements.txt
+```
+
+## 9. Author
+
+Eliseu13
+
+Machine Learning Project | 2026
